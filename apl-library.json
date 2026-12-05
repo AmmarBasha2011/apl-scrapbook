@@ -1,0 +1,20 @@
+{
+  "name": "scrapbook",
+  "package": "scrapbook",
+  "version": "1.0.0",
+  "title": "مكتبة scrapbook — مكتبة scrapbook للغة APL للغة APL",
+  "description": "مكتبة scrapbook للغة APL. كلمات عربية للغة APL تلف حزمة scrapbook.",
+  "entry": "scrapbook_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "scrapbook"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "scrapbook"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-scrapbook"
+}
